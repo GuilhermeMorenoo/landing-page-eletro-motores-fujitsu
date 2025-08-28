@@ -121,6 +121,11 @@ button {
     width: 85px;
 }
 
+h5 {
+    text-decoration: none;
+    text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.5);
+}
+
 .mapa-container {
     position: relative;
     width: 95%;
